@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML links</title>
+
+	<style>
+		a:link
+		{
+			color: hotpink;
+			background-color: transparent;
+			text-decoration: none;
+		}
+
+		a:visited
+		{
+			color: orange;
+			background-color: black;
+		}
+
+		a:hover
+		{
+			color: purple;
+			background-color: khaki;
+		}
+
+
+	</style>
+
+
+
+</head>
+<body>
+
+	<h1>Internal Links</h1>
+	<a href="basic_structure.html">HTML basic structure</a>
+
+	<h1>External Links</h1>
+	<a href="https://www.arkib.gov.my/ms/">Visit arkib</a>
+
+	<h1>Target Attribute</h1>
+	<a href="html_colors.html" target="_blank">HTML colors</a>
+
+	<a href="html_images.html" target="_self">HTML Images</a>
+
+	<h1>Image as link</h1>
+
+	<a href="html_colors.html" target="_blank" title="Page of HTML colors">
+		<img src="button/button.png">
+	</a>
+
+	<h1>Button as link</h1>
+	<button onclick="document.location='html_colors.html'">HTML Colors</button>
+
+
+
+
+
+</body>
+</html>
